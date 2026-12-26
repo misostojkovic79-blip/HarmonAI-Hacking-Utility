@@ -1,0 +1,6 @@
+{
+  "name": "Titelseite",
+  "description": "Erstelle und personalisiere Zeitungs-Titelseiten mit eigenen Schlagzeilen, Storys und Fotos im Stil von Blick und 20 Minuten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

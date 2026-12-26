@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Titelseite</string>
+    <string name="nav_preview">Titelseite</string>
+    <string name="nav_studio">Anpassen</string>
+    <string name="nav_archive">Entwürfe</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_export">Exportieren</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_upload_photo">Eigenes Foto hochladen</string>
+    <string name="action_read_article">Hauptstory lesen</string>
+    <string name="template_blick">Blick-Stil</string>
+    <string name="template_twenty_min">20min-Stil</string>
+</resources>
